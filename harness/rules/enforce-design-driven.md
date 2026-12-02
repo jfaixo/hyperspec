@@ -2,9 +2,9 @@
 trigger: always_on
 ---
 
-## Enforce Hyperspec
+## Enforce Design Driven Development
 
-All conversations MUST use one of the following entrypoint skill:
+All AI sessions MUST use one of the following entrypoint skill:
 
 - intent
 - specs

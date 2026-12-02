@@ -15,10 +15,10 @@ Collaborate with the user to structure a high-level need using the repository's 
 
 ### 1. Determine Action & Context
 
-1. Read `/.hyperspec/hyperspec.json` to identify `"issue-tracker"`, load `/.hyperspec/issue-tracker-manual.md`, and read `/.hyperspec/templates/intent-issue-template.md`.
+1. Read `/.hyperspec/issue-tracker-manual.md`, and read `/.hyperspec/templates/intent-issue-template.md`.
 2. Inspect the target issue when an issue reference (number, URL, or path) is given; otherwise list or search open issues to prevent duplicates.
 3. Gather high-level requirements: target personas, motivations, expected outcomes, scope boundaries, and likely impacted specifications. Ask clarifying questions when details are missing.
-4. Keep requsirements high-level; defer detailed acceptance criteria (AACs), test matrices, and low-level API contracts to `specs/` via `/specs`.
+4. Keep requirements high-level; defer detailed acceptance criteria (AACs), test matrices, and low-level API contracts to `specs/` via `/specs`.
 
 ### 2. Write intent issue
 
